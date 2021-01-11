@@ -1,4 +1,4 @@
-# Welcome to the Easy-Build for XBOX NT 5 kind-of-wiki!
+# Welcome to the Easy-Build NT 5 kind-of-wiki!
 
 # **WIP - WIKI UNDER CONSTRUCTION**
 
